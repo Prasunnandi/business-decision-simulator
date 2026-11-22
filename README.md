@@ -11,6 +11,17 @@ A quantitative **Strategic Business Intelligence & Market Expansion Simulator** 
 
 ---
 
+## 📸 Working System Preview
+
+![Business Expansion Simulator & Multi-Scenario DCF Matrix](docs/screenshots/dashboard.png)
+
+## 📊 Kaggle & Production Market Expansion Datasets
+
+The platform is pre-loaded with consumer demand and expansion benchmarks modeled after Kaggle Market Expansion & Telco/Retail Churn datasets:
+- [`kaggle_business_expansion_simulation_benchmark.csv`](data/kaggle_business_expansion_simulation_benchmark.csv): Real metro expansion profiles (Austin, Raleigh-Durham, Denver, Phoenix, Miami), addressable customer population, competitor density scales (1–5), CAPEX/OPEX structures, P10/P50/P90 pro-forma revenues, break-even months, 3-year ROI %, and Go/No-Go investment recommendations.
+
+---
+
 ## 🌟 Standout Feature: Business Expansion Decision Simulator
 
 Executive teams evaluating entry into new geographic cities, products, or territories require quantitative forecasting that blends demand, pricing power, competition, and capital outlays.
