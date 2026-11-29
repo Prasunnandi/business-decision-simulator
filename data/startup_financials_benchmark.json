@@ -1,0 +1,1422 @@
+{
+  "company": {
+    "name": "ApexScale AI Technologies Inc.",
+    "stage": "Series A",
+    "fundingRaisedUsd": 12000000,
+    "valuationPostMoneyUsd": 48000000,
+    "currency": "USD",
+    "benchmarkType": "B2B_ENTERPRISE_SAAS_FINANCIALS"
+  },
+  "metadata": {
+    "periodsCount": 36,
+    "startPeriod": "2024-01",
+    "endPeriod": "2026-12",
+    "generatedAt": "2026-11-29T07:15:00Z"
+  },
+  "monthlyFinancials": [
+    {
+      "month": "2024-01",
+      "arr": 1555200.0,
+      "mrr": 129600.0,
+      "grossRevenue": 145152.0,
+      "cogs": {
+        "cloudHosting": 11664.0,
+        "thirdPartyApis": 7680.0,
+        "customerSuccess": 18000,
+        "totalCogs": 37344.0
+      },
+      "grossProfit": 107808.0,
+      "grossMarginPct": 74.27,
+      "opex": {
+        "researchAndDevelopment": 186000,
+        "salesAndMarketing": 92328.0,
+        "generalAndAdministrative": 46500,
+        "totalOpex": 324828.0
+      },
+      "ebitda": -217020.0,
+      "netIncome": -219520.0,
+      "cashBalance": 11782980.0,
+      "grossBurn": 362172.0,
+      "netBurn": 217020.0,
+      "runwayMonths": 54.3,
+      "headcount": {
+        "engineering": 12,
+        "sales": 4,
+        "marketing": 2,
+        "ga": 3,
+        "total": 21
+      },
+      "unitEconomics": {
+        "cacUsd": 11541.0,
+        "ltvUsd": 82503.36,
+        "ltvCacRatio": 7.15,
+        "magicNumber": 4.04
+      }
+    },
+    {
+      "month": "2024-02",
+      "arr": 1679616.0,
+      "mrr": 139968.0,
+      "grossRevenue": 156764.16,
+      "cogs": {
+        "cloudHosting": 13047.12,
+        "thirdPartyApis": 8198.4,
+        "customerSuccess": 18000,
+        "totalCogs": 39245.52
+      },
+      "grossProfit": 117518.64,
+      "grossMarginPct": 74.97,
+      "opex": {
+        "researchAndDevelopment": 186000,
+        "salesAndMarketing": 94194.24,
+        "generalAndAdministrative": 46500,
+        "totalOpex": 326694.24
+      },
+      "ebitda": -209175.6,
+      "netIncome": -211675.6,
+      "cashBalance": 11573804.4,
+      "grossBurn": 365939.76,
+      "netBurn": 209175.6,
+      "runwayMonths": 55.3,
+      "headcount": {
+        "engineering": 12,
+        "sales": 4,
+        "marketing": 2,
+        "ga": 3,
+        "total": 21
+      },
+      "unitEconomics": {
+        "cacUsd": 10466.03,
+        "ltvUsd": 89943.44,
+        "ltvCacRatio": 8.59,
+        "magicNumber": 4.28
+      }
+    },
+    {
+      "month": "2024-03",
+      "arr": 1830781.44,
+      "mrr": 152565.12,
+      "grossRevenue": 170872.93,
+      "cogs": {
+        "cloudHosting": 14630.86,
+        "thirdPartyApis": 8828.26,
+        "customerSuccess": 18000,
+        "totalCogs": 41459.12
+      },
+      "grossProfit": 129413.81,
+      "grossMarginPct": 75.74,
+      "opex": {
+        "researchAndDevelopment": 186000,
+        "salesAndMarketing": 96461.72,
+        "generalAndAdministrative": 46500,
+        "totalOpex": 328961.72
+      },
+      "ebitda": -199547.91,
+      "netIncome": -202047.91,
+      "cashBalance": 11374256.49,
+      "grossBurn": 370420.84,
+      "netBurn": 199547.91,
+      "runwayMonths": 57.0,
+      "headcount": {
+        "engineering": 12,
+        "sales": 4,
+        "marketing": 2,
+        "ga": 3,
+        "total": 21
+      },
+      "unitEconomics": {
+        "cacUsd": 8769.25,
+        "ltvUsd": 99045.28,
+        "ltvCacRatio": 11.29,
+        "magicNumber": 5.12
+      }
+    },
+    {
+      "month": "2024-04",
+      "arr": 1958936.16,
+      "mrr": 163244.68,
+      "grossRevenue": 182834.04,
+      "cogs": {
+        "cloudHosting": 16042.02,
+        "thirdPartyApis": 9362.23,
+        "customerSuccess": 18000,
+        "totalCogs": 43404.25
+      },
+      "grossProfit": 139429.79,
+      "grossMarginPct": 76.26,
+      "opex": {
+        "researchAndDevelopment": 186000,
+        "salesAndMarketing": 98384.04,
+        "generalAndAdministrative": 46500,
+        "totalOpex": 330884.04
+      },
+      "ebitda": -191454.25,
+      "netIncome": -193954.25,
+      "cashBalance": 11182802.24,
+      "grossBurn": 374288.29,
+      "netBurn": 191454.25,
+      "runwayMonths": 58.4,
+      "headcount": {
+        "engineering": 12,
+        "sales": 4,
+        "marketing": 2,
+        "ga": 3,
+        "total": 21
+      },
+      "unitEconomics": {
+        "cacUsd": 10931.56,
+        "ltvUsd": 106706.05,
+        "ltvCacRatio": 9.76,
+        "magicNumber": 4.18
+      }
+    },
+    {
+      "month": "2024-05",
+      "arr": 2115651.0,
+      "mrr": 176304.25,
+      "grossRevenue": 197460.76,
+      "cogs": {
+        "cloudHosting": 17667.38,
+        "thirdPartyApis": 10015.21,
+        "customerSuccess": 18000,
+        "totalCogs": 45682.59
+      },
+      "grossProfit": 151778.17,
+      "grossMarginPct": 76.86,
+      "opex": {
+        "researchAndDevelopment": 186000,
+        "salesAndMarketing": 100734.76,
+        "generalAndAdministrative": 46500,
+        "totalOpex": 333234.76
+      },
+      "ebitda": -181456.59,
+      "netIncome": -183956.59,
+      "cashBalance": 11001345.65,
+      "grossBurn": 378917.35,
+      "netBurn": 181456.59,
+      "runwayMonths": 60.6,
+      "headcount": {
+        "engineering": 12,
+        "sales": 4,
+        "marketing": 2,
+        "ga": 3,
+        "total": 21
+      },
+      "unitEconomics": {
+        "cacUsd": 9157.71,
+        "ltvUsd": 116149.24,
+        "ltvCacRatio": 12.68,
+        "magicNumber": 5.04
+      }
+    },
+    {
+      "month": "2024-06",
+      "arr": 2327216.16,
+      "mrr": 193934.68,
+      "grossRevenue": 217206.84,
+      "cogs": {
+        "cloudHosting": 19704.12,
+        "thirdPartyApis": 10896.73,
+        "customerSuccess": 18000,
+        "totalCogs": 48600.85
+      },
+      "grossProfit": 168605.99,
+      "grossMarginPct": 77.62,
+      "opex": {
+        "researchAndDevelopment": 186000,
+        "salesAndMarketing": 103908.24,
+        "generalAndAdministrative": 46500,
+        "totalOpex": 336408.24
+      },
+      "ebitda": -167802.25,
+      "netIncome": -170302.25,
+      "cashBalance": 10833543.4,
+      "grossBurn": 385009.09,
+      "netBurn": 167802.25,
+      "runwayMonths": 64.6,
+      "headcount": {
+        "engineering": 12,
+        "sales": 4,
+        "marketing": 2,
+        "ga": 3,
+        "total": 21
+      },
+      "unitEconomics": {
+        "cacUsd": 6494.27,
+        "ltvUsd": 129027.51,
+        "ltvCacRatio": 19.87,
+        "magicNumber": 6.72
+      }
+    },
+    {
+      "month": "2024-07",
+      "arr": 2536665.6,
+      "mrr": 211388.8,
+      "grossRevenue": 236755.46,
+      "cogs": {
+        "cloudHosting": 21724.99,
+        "thirdPartyApis": 11769.44,
+        "customerSuccess": 25000,
+        "totalCogs": 58494.43
+      },
+      "grossProfit": 178261.03,
+      "grossMarginPct": 75.29,
+      "opex": {
+        "researchAndDevelopment": 229500,
+        "salesAndMarketing": 141549.98,
+        "generalAndAdministrative": 57000,
+        "totalOpex": 428049.98
+      },
+      "ebitda": -249788.95,
+      "netIncome": -252288.95,
+      "cashBalance": 10583754.45,
+      "grossBurn": 486544.41,
+      "netBurn": 249788.95,
+      "runwayMonths": 42.4,
+      "headcount": {
+        "engineering": 15,
+        "sales": 6,
+        "marketing": 3,
+        "ga": 4,
+        "total": 28
+      },
+      "unitEconomics": {
+        "cacUsd": 9436.67,
+        "ltvUsd": 102313.69,
+        "ltvCacRatio": 10.84,
+        "magicNumber": 4.84
+      }
+    },
+    {
+      "month": "2024-08",
+      "arr": 2739598.8,
+      "mrr": 228299.9,
+      "grossRevenue": 255695.89,
+      "cogs": {
+        "cloudHosting": 23696.99,
+        "thirdPartyApis": 12615.0,
+        "customerSuccess": 25000,
+        "totalCogs": 61311.99
+      },
+      "grossProfit": 194383.9,
+      "grossMarginPct": 76.02,
+      "opex": {
+        "researchAndDevelopment": 229500,
+        "salesAndMarketing": 144593.98,
+        "generalAndAdministrative": 57000,
+        "totalOpex": 431093.98
+      },
+      "ebitda": -236710.08,
+      "netIncome": -239210.08,
+      "cashBalance": 10347044.37,
+      "grossBurn": 492405.97,
+      "netBurn": 236710.08,
+      "runwayMonths": 43.7,
+      "headcount": {
+        "engineering": 15,
+        "sales": 6,
+        "marketing": 3,
+        "ga": 4,
+        "total": 28
+      },
+      "unitEconomics": {
+        "cacUsd": 9639.6,
+        "ltvUsd": 111570.16,
+        "ltvCacRatio": 11.57,
+        "magicNumber": 4.55
+      }
+    },
+    {
+      "month": "2024-09",
+      "arr": 2986162.68,
+      "mrr": 248846.89,
+      "grossRevenue": 278708.52,
+      "cogs": {
+        "cloudHosting": 25996.22,
+        "thirdPartyApis": 13642.34,
+        "customerSuccess": 25000,
+        "totalCogs": 64638.56
+      },
+      "grossProfit": 214069.96,
+      "grossMarginPct": 76.81,
+      "opex": {
+        "researchAndDevelopment": 229500,
+        "salesAndMarketing": 148292.44,
+        "generalAndAdministrative": 57000,
+        "totalOpex": 434792.44
+      },
+      "ebitda": -220722.48,
+      "netIncome": -223222.48,
+      "cashBalance": 10126321.89,
+      "grossBurn": 499431.0,
+      "netBurn": 220722.48,
+      "runwayMonths": 45.9,
+      "headcount": {
+        "engineering": 15,
+        "sales": 6,
+        "marketing": 3,
+        "ga": 4,
+        "total": 28
+      },
+      "unitEconomics": {
+        "cacUsd": 8238.47,
+        "ltvUsd": 122875.26,
+        "ltvCacRatio": 14.91,
+        "magicNumber": 5.44
+      }
+    },
+    {
+      "month": "2024-10",
+      "arr": 3314640.6,
+      "mrr": 276220.05,
+      "grossRevenue": 309366.46,
+      "cogs": {
+        "cloudHosting": 28909.8,
+        "thirdPartyApis": 15011.0,
+        "customerSuccess": 25000,
+        "totalCogs": 68920.8
+      },
+      "grossProfit": 240445.66,
+      "grossMarginPct": 77.72,
+      "opex": {
+        "researchAndDevelopment": 229500,
+        "salesAndMarketing": 153219.61,
+        "generalAndAdministrative": 57000,
+        "totalOpex": 439719.61
+      },
+      "ebitda": -199273.95,
+      "netIncome": -201773.95,
+      "cashBalance": 9927047.94,
+      "grossBurn": 508640.41,
+      "netBurn": 199273.95,
+      "runwayMonths": 49.8,
+      "headcount": {
+        "engineering": 15,
+        "sales": 6,
+        "marketing": 3,
+        "ga": 4,
+        "total": 28
+      },
+      "unitEconomics": {
+        "cacUsd": 6128.78,
+        "ltvUsd": 138007.43,
+        "ltvCacRatio": 22.52,
+        "magicNumber": 7.14
+      }
+    },
+    {
+      "month": "2024-11",
+      "arr": 3646104.6,
+      "mrr": 303842.05,
+      "grossRevenue": 340303.1,
+      "cogs": {
+        "cloudHosting": 31845.78,
+        "thirdPartyApis": 16392.1,
+        "customerSuccess": 25000,
+        "totalCogs": 73237.88
+      },
+      "grossProfit": 267065.22,
+      "grossMarginPct": 78.48,
+      "opex": {
+        "researchAndDevelopment": 229500,
+        "salesAndMarketing": 158191.57,
+        "generalAndAdministrative": 57000,
+        "totalOpex": 444691.57
+      },
+      "ebitda": -177626.35,
+      "netIncome": -180126.35,
+      "cashBalance": 9749421.59,
+      "grossBurn": 517929.45,
+      "netBurn": 177626.35,
+      "runwayMonths": 54.9,
+      "headcount": {
+        "engineering": 15,
+        "sales": 6,
+        "marketing": 3,
+        "ga": 4,
+        "total": 28
+      },
+      "unitEconomics": {
+        "cacUsd": 6327.66,
+        "ltvUsd": 153292.65,
+        "ltvCacRatio": 24.23,
+        "magicNumber": 6.91
+      }
+    },
+    {
+      "month": "2024-12",
+      "arr": 3974253.96,
+      "mrr": 331187.83,
+      "grossRevenue": 370930.37,
+      "cogs": {
+        "cloudHosting": 34756.9,
+        "thirdPartyApis": 17759.39,
+        "customerSuccess": 25000,
+        "totalCogs": 77516.29
+      },
+      "grossProfit": 293414.08,
+      "grossMarginPct": 79.1,
+      "opex": {
+        "researchAndDevelopment": 229500,
+        "salesAndMarketing": 163113.81,
+        "generalAndAdministrative": 57000,
+        "totalOpex": 449613.81
+      },
+      "ebitda": -156199.73,
+      "netIncome": -158699.73,
+      "cashBalance": 9593221.86,
+      "grossBurn": 527130.1,
+      "netBurn": 156199.73,
+      "runwayMonths": 61.4,
+      "headcount": {
+        "engineering": 15,
+        "sales": 6,
+        "marketing": 3,
+        "ga": 4,
+        "total": 28
+      },
+      "unitEconomics": {
+        "cacUsd": 6796.41,
+        "ltvUsd": 168409.01,
+        "ltvCacRatio": 24.78,
+        "magicNumber": 6.58
+      }
+    },
+    {
+      "month": "2025-01",
+      "arr": 4252451.76,
+      "mrr": 354370.98,
+      "grossRevenue": 396895.5,
+      "cogs": {
+        "cloudHosting": 37293.39,
+        "thirdPartyApis": 18918.55,
+        "customerSuccess": 32000,
+        "totalCogs": 88211.94
+      },
+      "grossProfit": 308683.56,
+      "grossMarginPct": 77.77,
+      "opex": {
+        "researchAndDevelopment": 273000,
+        "salesAndMarketing": 201786.78,
+        "generalAndAdministrative": 67500,
+        "totalOpex": 542286.78
+      },
+      "ebitda": -233603.22,
+      "netIncome": -236103.22,
+      "cashBalance": 9359618.64,
+      "grossBurn": 630498.72,
+      "netBurn": 233603.22,
+      "runwayMonths": 40.1,
+      "headcount": {
+        "engineering": 18,
+        "sales": 8,
+        "marketing": 4,
+        "ga": 5,
+        "total": 35
+      },
+      "unitEconomics": {
+        "cacUsd": 10089.34,
+        "ltvUsd": 141734.22,
+        "ltvCacRatio": 14.05,
+        "magicNumber": 4.43
+      }
+    },
+    {
+      "month": "2025-02",
+      "arr": 4550123.4,
+      "mrr": 379176.95,
+      "grossRevenue": 424678.18,
+      "cogs": {
+        "cloudHosting": 39975.93,
+        "thirdPartyApis": 20158.85,
+        "customerSuccess": 32000,
+        "totalCogs": 92134.78
+      },
+      "grossProfit": 332543.4,
+      "grossMarginPct": 78.3,
+      "opex": {
+        "researchAndDevelopment": 273000,
+        "salesAndMarketing": 206251.85,
+        "generalAndAdministrative": 67500,
+        "totalOpex": 546751.85
+      },
+      "ebitda": -214208.45,
+      "netIncome": -216708.45,
+      "cashBalance": 9145410.19,
+      "grossBurn": 638886.63,
+      "netBurn": 214208.45,
+      "runwayMonths": 42.7,
+      "headcount": {
+        "engineering": 18,
+        "sales": 8,
+        "marketing": 4,
+        "ga": 5,
+        "total": 35
+      },
+      "unitEconomics": {
+        "cacUsd": 9375.08,
+        "ltvUsd": 152689.14,
+        "ltvCacRatio": 16.29,
+        "magicNumber": 4.63
+      }
+    },
+    {
+      "month": "2025-03",
+      "arr": 4914133.32,
+      "mrr": 409511.11,
+      "grossRevenue": 458652.44,
+      "cogs": {
+        "cloudHosting": 43156.0,
+        "thirdPartyApis": 21675.56,
+        "customerSuccess": 32000,
+        "totalCogs": 96831.56
+      },
+      "grossProfit": 361820.88,
+      "grossMarginPct": 78.89,
+      "opex": {
+        "researchAndDevelopment": 273000,
+        "salesAndMarketing": 211712.0,
+        "generalAndAdministrative": 67500,
+        "totalOpex": 552212.0
+      },
+      "ebitda": -190391.12,
+      "netIncome": -192891.12,
+      "cashBalance": 8955019.07,
+      "grossBurn": 649043.56,
+      "netBurn": 190391.12,
+      "runwayMonths": 47.0,
+      "headcount": {
+        "engineering": 18,
+        "sales": 8,
+        "marketing": 4,
+        "ga": 5,
+        "total": 35
+      },
+      "unitEconomics": {
+        "cacUsd": 7841.19,
+        "ltvUsd": 166146.85,
+        "ltvCacRatio": 21.19,
+        "magicNumber": 5.57
+      }
+    },
+    {
+      "month": "2025-04",
+      "arr": 5208981.36,
+      "mrr": 434081.78,
+      "grossRevenue": 486171.59,
+      "cogs": {
+        "cloudHosting": 45817.36,
+        "thirdPartyApis": 22904.09,
+        "customerSuccess": 32000,
+        "totalCogs": 100721.45
+      },
+      "grossProfit": 385450.14,
+      "grossMarginPct": 79.28,
+      "opex": {
+        "researchAndDevelopment": 273000,
+        "salesAndMarketing": 216134.72,
+        "generalAndAdministrative": 67500,
+        "totalOpex": 556634.72
+      },
+      "ebitda": -171184.58,
+      "netIncome": -173684.58,
+      "cashBalance": 8783834.49,
+      "grossBurn": 657356.17,
+      "netBurn": 171184.58,
+      "runwayMonths": 51.3,
+      "headcount": {
+        "engineering": 18,
+        "sales": 8,
+        "marketing": 4,
+        "ga": 5,
+        "total": 35
+      },
+      "unitEconomics": {
+        "cacUsd": 10292.13,
+        "ltvUsd": 176986.3,
+        "ltvCacRatio": 17.2,
+        "magicNumber": 4.34
+      }
+    },
+    {
+      "month": "2025-05",
+      "arr": 5573610.0,
+      "mrr": 464467.5,
+      "grossRevenue": 520203.6,
+      "cogs": {
+        "cloudHosting": 49002.07,
+        "thirdPartyApis": 24423.38,
+        "customerSuccess": 32000,
+        "totalCogs": 105425.45
+      },
+      "grossProfit": 414778.15,
+      "grossMarginPct": 79.73,
+      "opex": {
+        "researchAndDevelopment": 273000,
+        "salesAndMarketing": 221604.15,
+        "generalAndAdministrative": 67500,
+        "totalOpex": 562104.15
+      },
+      "ebitda": -147326.0,
+      "netIncome": -149826.0,
+      "cashBalance": 8636508.49,
+      "grossBurn": 667529.6,
+      "netBurn": 147326.0,
+      "runwayMonths": 58.6,
+      "headcount": {
+        "engineering": 18,
+        "sales": 8,
+        "marketing": 4,
+        "ga": 5,
+        "total": 35
+      },
+      "unitEconomics": {
+        "cacUsd": 8207.56,
+        "ltvUsd": 190450.25,
+        "ltvCacRatio": 23.2,
+        "magicNumber": 5.28
+      }
+    },
+    {
+      "month": "2025-06",
+      "arr": 6019498.8,
+      "mrr": 501624.9,
+      "grossRevenue": 561819.89,
+      "cogs": {
+        "cloudHosting": 52796.24,
+        "thirdPartyApis": 26281.25,
+        "customerSuccess": 32000,
+        "totalCogs": 111077.49
+      },
+      "grossProfit": 450742.4,
+      "grossMarginPct": 80.23,
+      "opex": {
+        "researchAndDevelopment": 273000,
+        "salesAndMarketing": 228292.48,
+        "generalAndAdministrative": 67500,
+        "totalOpex": 568792.48
+      },
+      "ebitda": -118050.08,
+      "netIncome": -120550.08,
+      "cashBalance": 8518458.41,
+      "grossBurn": 679869.97,
+      "netBurn": 118050.08,
+      "runwayMonths": 72.2,
+      "headcount": {
+        "engineering": 18,
+        "sales": 8,
+        "marketing": 4,
+        "ga": 5,
+        "total": 35
+      },
+      "unitEconomics": {
+        "cacUsd": 6917.95,
+        "ltvUsd": 206976.17,
+        "ltvCacRatio": 29.92,
+        "magicNumber": 6.33
+      }
+    },
+    {
+      "month": "2025-07",
+      "arr": 6440863.68,
+      "mrr": 536738.64,
+      "grossRevenue": 601147.28,
+      "cogs": {
+        "cloudHosting": 56406.48,
+        "thirdPartyApis": 28036.93,
+        "customerSuccess": 39000,
+        "totalCogs": 123443.41
+      },
+      "grossProfit": 477703.87,
+      "grossMarginPct": 79.47,
+      "opex": {
+        "researchAndDevelopment": 316500,
+        "salesAndMarketing": 269112.96,
+        "generalAndAdministrative": 78000,
+        "totalOpex": 663612.96
+      },
+      "ebitda": -185909.09,
+      "netIncome": -188409.09,
+      "cashBalance": 8332549.32,
+      "grossBurn": 787056.37,
+      "netBurn": 185909.09,
+      "runwayMonths": 44.8,
+      "headcount": {
+        "engineering": 21,
+        "sales": 10,
+        "marketing": 5,
+        "ga": 6,
+        "total": 42
+      },
+      "unitEconomics": {
+        "cacUsd": 8681.06,
+        "ltvUsd": 182805.51,
+        "ltvCacRatio": 21.06,
+        "magicNumber": 5.03
+      }
+    },
+    {
+      "month": "2025-08",
+      "arr": 6891724.08,
+      "mrr": 574310.34,
+      "grossRevenue": 643227.58,
+      "cogs": {
+        "cloudHosting": 60237.93,
+        "thirdPartyApis": 29915.52,
+        "customerSuccess": 39000,
+        "totalCogs": 129153.45
+      },
+      "grossProfit": 514074.13,
+      "grossMarginPct": 79.92,
+      "opex": {
+        "researchAndDevelopment": 316500,
+        "salesAndMarketing": 275875.86,
+        "generalAndAdministrative": 78000,
+        "totalOpex": 670375.86
+      },
+      "ebitda": -156301.73,
+      "netIncome": -158801.73,
+      "cashBalance": 8176247.59,
+      "grossBurn": 799529.31,
+      "netBurn": 156301.73,
+      "runwayMonths": 52.3,
+      "headcount": {
+        "engineering": 21,
+        "sales": 10,
+        "marketing": 5,
+        "ga": 6,
+        "total": 42
+      },
+      "unitEconomics": {
+        "cacUsd": 8359.87,
+        "ltvUsd": 196709.5,
+        "ltvCacRatio": 23.53,
+        "magicNumber": 5.25
+      }
+    },
+    {
+      "month": "2025-09",
+      "arr": 7443062.04,
+      "mrr": 620255.17,
+      "grossRevenue": 694685.79,
+      "cogs": {
+        "cloudHosting": 64822.97,
+        "thirdPartyApis": 32212.76,
+        "customerSuccess": 39000,
+        "totalCogs": 136035.73
+      },
+      "grossProfit": 558650.06,
+      "grossMarginPct": 80.42,
+      "opex": {
+        "researchAndDevelopment": 316500,
+        "salesAndMarketing": 284145.93,
+        "generalAndAdministrative": 78000,
+        "totalOpex": 678645.93
+      },
+      "ebitda": -119995.87,
+      "netIncome": -122495.87,
+      "cashBalance": 8056251.72,
+      "grossBurn": 814681.66,
+      "netBurn": 119995.87,
+      "runwayMonths": 67.1,
+      "headcount": {
+        "engineering": 21,
+        "sales": 10,
+        "marketing": 5,
+        "ga": 6,
+        "total": 42
+      },
+      "unitEconomics": {
+        "cacUsd": 6930.39,
+        "ltvUsd": 213775.37,
+        "ltvCacRatio": 30.85,
+        "magicNumber": 6.29
+      }
+    },
+    {
+      "month": "2025-10",
+      "arr": 8112937.68,
+      "mrr": 676078.14,
+      "grossRevenue": 757207.52,
+      "cogs": {
+        "cloudHosting": 70297.03,
+        "thirdPartyApis": 35003.91,
+        "customerSuccess": 39000,
+        "totalCogs": 144300.94
+      },
+      "grossProfit": 612906.58,
+      "grossMarginPct": 80.94,
+      "opex": {
+        "researchAndDevelopment": 316500,
+        "salesAndMarketing": 294194.07,
+        "generalAndAdministrative": 78000,
+        "totalOpex": 688694.07
+      },
+      "ebitda": -75787.49,
+      "netIncome": -78287.49,
+      "cashBalance": 7980464.23,
+      "grossBurn": 832995.01,
+      "netBurn": 75787.49,
+      "runwayMonths": 105.3,
+      "headcount": {
+        "engineering": 21,
+        "sales": 10,
+        "marketing": 5,
+        "ga": 6,
+        "total": 42
+      },
+      "unitEconomics": {
+        "cacUsd": 5883.88,
+        "ltvUsd": 234521.85,
+        "ltvCacRatio": 39.86,
+        "magicNumber": 7.45
+      }
+    },
+    {
+      "month": "2025-11",
+      "arr": 8761972.68,
+      "mrr": 730164.39,
+      "grossRevenue": 817784.12,
+      "cogs": {
+        "cloudHosting": 75614.8,
+        "thirdPartyApis": 37708.22,
+        "customerSuccess": 39000,
+        "totalCogs": 152323.02
+      },
+      "grossProfit": 665461.1,
+      "grossMarginPct": 81.37,
+      "opex": {
+        "researchAndDevelopment": 316500,
+        "salesAndMarketing": 303929.59,
+        "generalAndAdministrative": 78000,
+        "totalOpex": 698429.59
+      },
+      "ebitda": -32968.49,
+      "netIncome": -35468.49,
+      "cashBalance": 7947495.74,
+      "grossBurn": 850752.61,
+      "netBurn": 32968.49,
+      "runwayMonths": 241.1,
+      "headcount": {
+        "engineering": 21,
+        "sales": 10,
+        "marketing": 5,
+        "ga": 6,
+        "total": 42
+      },
+      "unitEconomics": {
+        "cacUsd": 6331.87,
+        "ltvUsd": 254629.18,
+        "ltvCacRatio": 40.21,
+        "magicNumber": 6.92
+      }
+    },
+    {
+      "month": "2025-12",
+      "arr": 9462930.48,
+      "mrr": 788577.54,
+      "grossRevenue": 883206.84,
+      "cogs": {
+        "cloudHosting": 81321.98,
+        "thirdPartyApis": 40628.88,
+        "customerSuccess": 39000,
+        "totalCogs": 160950.86
+      },
+      "grossProfit": 722255.98,
+      "grossMarginPct": 81.78,
+      "opex": {
+        "researchAndDevelopment": 316500,
+        "salesAndMarketing": 314443.96,
+        "generalAndAdministrative": 78000,
+        "totalOpex": 708943.96
+      },
+      "ebitda": 13312.02,
+      "netIncome": 10812.02,
+      "cashBalance": 7960807.76,
+      "grossBurn": 869894.82,
+      "netBurn": 0,
+      "runwayMonths": 99.0,
+      "headcount": {
+        "engineering": 21,
+        "sales": 10,
+        "marketing": 5,
+        "ga": 6,
+        "total": 42
+      },
+      "unitEconomics": {
+        "cacUsd": 6047.0,
+        "ltvUsd": 276385.16,
+        "ltvCacRatio": 45.71,
+        "magicNumber": 7.22
+      }
+    },
+    {
+      "month": "2026-01",
+      "arr": 10030706.28,
+      "mrr": 835892.19,
+      "grossRevenue": 936199.25,
+      "cogs": {
+        "cloudHosting": 86030.3,
+        "thirdPartyApis": 42994.61,
+        "customerSuccess": 46000,
+        "totalCogs": 175024.91
+      },
+      "grossProfit": 761174.34,
+      "grossMarginPct": 81.3,
+      "opex": {
+        "researchAndDevelopment": 360000,
+        "salesAndMarketing": 357460.59,
+        "generalAndAdministrative": 88500,
+        "totalOpex": 805960.59
+      },
+      "ebitda": -44786.25,
+      "netIncome": -47286.25,
+      "cashBalance": 7916021.51,
+      "grossBurn": 980985.5,
+      "netBurn": 44786.25,
+      "runwayMonths": 176.8,
+      "headcount": {
+        "engineering": 24,
+        "sales": 12,
+        "marketing": 6,
+        "ga": 7,
+        "total": 49
+      },
+      "unitEconomics": {
+        "cacUsd": 8718.55,
+        "ltvUsd": 249641.76,
+        "ltvCacRatio": 28.63,
+        "magicNumber": 5.05
+      }
+    },
+    {
+      "month": "2026-02",
+      "arr": 10632548.64,
+      "mrr": 886045.72,
+      "grossRevenue": 992371.21,
+      "cogs": {
+        "cloudHosting": 90994.11,
+        "thirdPartyApis": 45502.29,
+        "customerSuccess": 46000,
+        "totalCogs": 182496.4
+      },
+      "grossProfit": 809874.81,
+      "grossMarginPct": 81.61,
+      "opex": {
+        "researchAndDevelopment": 360000,
+        "salesAndMarketing": 366488.23,
+        "generalAndAdministrative": 88500,
+        "totalOpex": 814988.23
+      },
+      "ebitda": -5113.42,
+      "netIncome": -7613.42,
+      "cashBalance": 7910908.09,
+      "grossBurn": 997484.63,
+      "netBurn": 5113.42,
+      "runwayMonths": 1547.1,
+      "headcount": {
+        "engineering": 24,
+        "sales": 12,
+        "marketing": 6,
+        "ga": 7,
+        "total": 49
+      },
+      "unitEconomics": {
+        "cacUsd": 8329.28,
+        "ltvUsd": 265629.27,
+        "ltvCacRatio": 31.89,
+        "magicNumber": 5.22
+      }
+    },
+    {
+      "month": "2026-03",
+      "arr": 11376827.04,
+      "mrr": 948068.92,
+      "grossRevenue": 1061837.19,
+      "cogs": {
+        "cloudHosting": 97026.2,
+        "thirdPartyApis": 48603.45,
+        "customerSuccess": 46000,
+        "totalCogs": 191629.65
+      },
+      "grossProfit": 870207.54,
+      "grossMarginPct": 81.95,
+      "opex": {
+        "researchAndDevelopment": 360000,
+        "salesAndMarketing": 377652.41,
+        "generalAndAdministrative": 88500,
+        "totalOpex": 826152.41
+      },
+      "ebitda": 44055.13,
+      "netIncome": 41555.13,
+      "cashBalance": 7954963.22,
+      "grossBurn": 1017782.06,
+      "netBurn": 0,
+      "runwayMonths": 99.0,
+      "headcount": {
+        "engineering": 24,
+        "sales": 12,
+        "marketing": 6,
+        "ga": 7,
+        "total": 49
+      },
+      "unitEconomics": {
+        "cacUsd": 6866.41,
+        "ltvUsd": 285407.44,
+        "ltvCacRatio": 41.57,
+        "magicNumber": 6.33
+      }
+    },
+    {
+      "month": "2026-04",
+      "arr": 11945668.44,
+      "mrr": 995472.37,
+      "grossRevenue": 1114929.05,
+      "cogs": {
+        "cloudHosting": 101742.51,
+        "thirdPartyApis": 50973.62,
+        "customerSuccess": 46000,
+        "totalCogs": 198716.13
+      },
+      "grossProfit": 916212.92,
+      "grossMarginPct": 82.18,
+      "opex": {
+        "researchAndDevelopment": 360000,
+        "salesAndMarketing": 386185.03,
+        "generalAndAdministrative": 88500,
+        "totalOpex": 834685.03
+      },
+      "ebitda": 81527.89,
+      "netIncome": 79027.89,
+      "cashBalance": 8036491.11,
+      "grossBurn": 1033401.16,
+      "netBurn": 0,
+      "runwayMonths": 99.0,
+      "headcount": {
+        "engineering": 24,
+        "sales": 12,
+        "marketing": 6,
+        "ga": 7,
+        "total": 49
+      },
+      "unitEconomics": {
+        "cacUsd": 9419.15,
+        "ltvUsd": 300518.89,
+        "ltvCacRatio": 31.91,
+        "magicNumber": 4.64
+      }
+    },
+    {
+      "month": "2026-05",
+      "arr": 12662408.52,
+      "mrr": 1055200.71,
+      "grossRevenue": 1181824.8,
+      "cogs": {
+        "cloudHosting": 107568.06,
+        "thirdPartyApis": 53960.04,
+        "customerSuccess": 46000,
+        "totalCogs": 207528.1
+      },
+      "grossProfit": 974296.7,
+      "grossMarginPct": 82.44,
+      "opex": {
+        "researchAndDevelopment": 360000,
+        "salesAndMarketing": 396936.13,
+        "generalAndAdministrative": 88500,
+        "totalOpex": 845436.13
+      },
+      "ebitda": 128860.57,
+      "netIncome": 126360.57,
+      "cashBalance": 8165351.68,
+      "grossBurn": 1052964.23,
+      "netBurn": 0,
+      "runwayMonths": 99.0,
+      "headcount": {
+        "engineering": 24,
+        "sales": 12,
+        "marketing": 6,
+        "ga": 7,
+        "total": 49
+      },
+      "unitEconomics": {
+        "cacUsd": 7633.39,
+        "ltvUsd": 319557.84,
+        "ltvCacRatio": 41.86,
+        "magicNumber": 5.74
+      }
+    },
+    {
+      "month": "2026-06",
+      "arr": 13422153.0,
+      "mrr": 1118512.75,
+      "grossRevenue": 1252734.28,
+      "cogs": {
+        "cloudHosting": 113716.15,
+        "thirdPartyApis": 57125.64,
+        "customerSuccess": 46000,
+        "totalCogs": 216841.79
+      },
+      "grossProfit": 1035892.49,
+      "grossMarginPct": 82.69,
+      "opex": {
+        "researchAndDevelopment": 360000,
+        "salesAndMarketing": 408332.29,
+        "generalAndAdministrative": 88500,
+        "totalOpex": 856832.29
+      },
+      "ebitda": 179060.2,
+      "netIncome": 176560.2,
+      "cashBalance": 8344411.88,
+      "grossBurn": 1073674.08,
+      "netBurn": 0,
+      "runwayMonths": 99.0,
+      "headcount": {
+        "engineering": 24,
+        "sales": 12,
+        "marketing": 6,
+        "ga": 7,
+        "total": 49
+      },
+      "unitEconomics": {
+        "cacUsd": 7424.22,
+        "ltvUsd": 339758.52,
+        "ltvCacRatio": 45.76,
+        "magicNumber": 5.92
+      }
+    },
+    {
+      "month": "2026-07",
+      "arr": 14361703.68,
+      "mrr": 1196808.64,
+      "grossRevenue": 1340425.68,
+      "cogs": {
+        "cloudHosting": 121212.78,
+        "thirdPartyApis": 61040.43,
+        "customerSuccess": 53000,
+        "totalCogs": 235253.21
+      },
+      "grossProfit": 1105172.47,
+      "grossMarginPct": 82.45,
+      "opex": {
+        "researchAndDevelopment": 403500,
+        "salesAndMarketing": 456925.56,
+        "generalAndAdministrative": 99000,
+        "totalOpex": 959425.56
+      },
+      "ebitda": 145746.91,
+      "netIncome": 143246.91,
+      "cashBalance": 8490158.79,
+      "grossBurn": 1194678.77,
+      "netBurn": 0,
+      "runwayMonths": 99.0,
+      "headcount": {
+        "engineering": 27,
+        "sales": 14,
+        "marketing": 7,
+        "ga": 8,
+        "total": 56
+      },
+      "unitEconomics": {
+        "cacUsd": 6622.11,
+        "ltvUsd": 317175.66,
+        "ltvCacRatio": 47.9,
+        "magicNumber": 6.6
+      }
+    },
+    {
+      "month": "2026-08",
+      "arr": 15223405.92,
+      "mrr": 1268617.16,
+      "grossRevenue": 1420851.22,
+      "cogs": {
+        "cloudHosting": 128125.54,
+        "thirdPartyApis": 64630.86,
+        "customerSuccess": 53000,
+        "totalCogs": 245756.4
+      },
+      "grossProfit": 1175094.82,
+      "grossMarginPct": 82.7,
+      "opex": {
+        "researchAndDevelopment": 403500,
+        "salesAndMarketing": 469851.09,
+        "generalAndAdministrative": 99000,
+        "totalOpex": 972351.09
+      },
+      "ebitda": 202743.73,
+      "netIncome": 200243.73,
+      "cashBalance": 8692902.52,
+      "grossBurn": 1218107.49,
+      "netBurn": 0,
+      "runwayMonths": 99.0,
+      "headcount": {
+        "engineering": 27,
+        "sales": 14,
+        "marketing": 7,
+        "ga": 8,
+        "total": 56
+      },
+      "unitEconomics": {
+        "cacUsd": 7457.95,
+        "ltvUsd": 337225.63,
+        "ltvCacRatio": 45.22,
+        "magicNumber": 5.83
+      }
+    },
+    {
+      "month": "2026-09",
+      "arr": 16136810.28,
+      "mrr": 1344734.19,
+      "grossRevenue": 1506102.29,
+      "cogs": {
+        "cloudHosting": 135426.08,
+        "thirdPartyApis": 68436.71,
+        "customerSuccess": 53000,
+        "totalCogs": 256862.79
+      },
+      "grossProfit": 1249239.5,
+      "grossMarginPct": 82.95,
+      "opex": {
+        "researchAndDevelopment": 403500,
+        "salesAndMarketing": 483552.15,
+        "generalAndAdministrative": 99000,
+        "totalOpex": 986052.15
+      },
+      "ebitda": 263187.35,
+      "netIncome": 260687.35,
+      "cashBalance": 8956089.87,
+      "grossBurn": 1242914.94,
+      "netBurn": 0,
+      "runwayMonths": 99.0,
+      "headcount": {
+        "engineering": 27,
+        "sales": 14,
+        "marketing": 7,
+        "ga": 8,
+        "total": 56
+      },
+      "unitEconomics": {
+        "cacUsd": 7217.2,
+        "ltvUsd": 358539.75,
+        "ltvCacRatio": 49.68,
+        "magicNumber": 6.01
+      }
+    },
+    {
+      "month": "2026-10",
+      "arr": 17266386.96,
+      "mrr": 1438865.58,
+      "grossRevenue": 1611529.45,
+      "cogs": {
+        "cloudHosting": 144347.9,
+        "thirdPartyApis": 73143.28,
+        "customerSuccess": 53000,
+        "totalCogs": 270491.18
+      },
+      "grossProfit": 1341038.27,
+      "grossMarginPct": 83.22,
+      "opex": {
+        "researchAndDevelopment": 403500,
+        "salesAndMarketing": 500495.8,
+        "generalAndAdministrative": 99000,
+        "totalOpex": 1002995.8
+      },
+      "ebitda": 338042.47,
+      "netIncome": 335542.47,
+      "cashBalance": 9294132.34,
+      "grossBurn": 1273486.98,
+      "netBurn": 0,
+      "runwayMonths": 99.0,
+      "headcount": {
+        "engineering": 27,
+        "sales": 14,
+        "marketing": 7,
+        "ga": 8,
+        "total": 56
+      },
+      "unitEconomics": {
+        "cacUsd": 6030.07,
+        "ltvUsd": 384886.27,
+        "ltvCacRatio": 63.83,
+        "magicNumber": 7.24
+      }
+    },
+    {
+      "month": "2026-11",
+      "arr": 18302370.12,
+      "mrr": 1525197.51,
+      "grossRevenue": 1708221.21,
+      "cogs": {
+        "cloudHosting": 152567.78,
+        "thirdPartyApis": 77459.88,
+        "customerSuccess": 53000,
+        "totalCogs": 283027.66
+      },
+      "grossProfit": 1425193.55,
+      "grossMarginPct": 83.43,
+      "opex": {
+        "researchAndDevelopment": 403500,
+        "salesAndMarketing": 516035.55,
+        "generalAndAdministrative": 99000,
+        "totalOpex": 1018535.55
+      },
+      "ebitda": 406658.0,
+      "netIncome": 404158.0,
+      "cashBalance": 9700790.34,
+      "grossBurn": 1301563.21,
+      "netBurn": 0,
+      "runwayMonths": 99.0,
+      "headcount": {
+        "engineering": 27,
+        "sales": 14,
+        "marketing": 7,
+        "ga": 8,
+        "total": 56
+      },
+      "unitEconomics": {
+        "cacUsd": 6789.94,
+        "ltvUsd": 409008.95,
+        "ltvCacRatio": 60.24,
+        "magicNumber": 6.38
+      }
+    },
+    {
+      "month": "2026-12",
+      "arr": 19400512.32,
+      "mrr": 1616709.36,
+      "grossRevenue": 1810714.48,
+      "cogs": {
+        "cloudHosting": 161253.84,
+        "thirdPartyApis": 82035.47,
+        "customerSuccess": 53000,
+        "totalCogs": 296289.31
+      },
+      "grossProfit": 1514425.17,
+      "grossMarginPct": 83.64,
+      "opex": {
+        "researchAndDevelopment": 403500,
+        "salesAndMarketing": 532507.68,
+        "generalAndAdministrative": 99000,
+        "totalOpex": 1035007.68
+      },
+      "ebitda": 479417.49,
+      "netIncome": 476917.49,
+      "cashBalance": 10180207.83,
+      "grossBurn": 1331296.99,
+      "netBurn": 0,
+      "runwayMonths": 99.0,
+      "headcount": {
+        "engineering": 27,
+        "sales": 14,
+        "marketing": 7,
+        "ga": 8,
+        "total": 56
+      },
+      "unitEconomics": {
+        "cacUsd": 6656.35,
+        "ltvUsd": 434640.76,
+        "ltvCacRatio": 65.3,
+        "magicNumber": 6.56
+      }
+    }
+  ]
+}
